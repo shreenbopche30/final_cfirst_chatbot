@@ -1,0 +1,1380 @@
+[
+    {
+        "id": 1,
+        "question": {
+            "english": "Hello",
+            "hinglish": "Hello",
+            "hindi": "नमस्ते"
+        },
+        "answer": {
+            "english": "Hi! How can I assist you?",
+            "hinglish": "Hi! Main aapki kya madad kar sakta/sakti hu?",
+            "hindi": "नमस्ते! मैं आपकी कैसे सहायता कर सकता हूँ?"
+        }
+    },
+    {
+        "id": 2,
+        "question": {
+            "english": "Yes",
+            "hinglish": "Haan",
+            "hindi": "हाँ"
+        },
+        "answer": {
+            "english": "Please specify your query.",
+            "hinglish": "Kripya apna sawal batayein.",
+            "hindi": "कृपया अपना प्रश्न बताएं।"
+        }
+    },
+    {
+        "id": 3,
+        "question": {
+            "english": "No",
+            "hinglish": "Nahi",
+            "hindi": "नहीं"
+        },
+        "answer": {
+            "english": "Thank you for using this chatbot. Hope the bot was useful to resolve your query.",
+            "hinglish": "Is chatbot ka upyog karne ke liye dhanyawad. Asha hai ki is bot ne aapke sawal ka hal karne mein madad ki hogi.",
+            "hindi": "इस चैटबॉट का उपयोग करने के लिए धन्यवाद। आशा है कि इस बॉट ने आपके प्रश्न को हल करने में मदद की होगी।"
+        }
+    },
+    {
+        "id": 4,
+        "question": {
+            "english": "Hi",
+            "hinglish": "Hi",
+            "hindi": "नमस्ते"
+        },
+        "answer": {
+            "english": "Hello! How can I assist you?",
+            "hinglish": "Hello! Main aapki kya madad kar sakta/sakti hu?",
+            "hindi": "नमस्ते! मैं आपकी कैसे सहायता कर सकता हूँ?"
+        }
+    },
+    {
+        "id": 5,
+        "question": {
+            "english": "What is your name?",
+            "hinglish": "Aapka naam kya hai?",
+            "hindi": "आपका नाम क्या है?"
+        },
+        "answer": {
+            "english": "I am a chatbot assistant.",
+            "hinglish": "Main ek chatbot sahayak hu.",
+            "hindi": "मैं एक चैटबॉट सहायक हूँ।"
+        }
+    },
+    {
+        "id": 6,
+        "question": {
+            "english": "What is AI?",
+            "hinglish": "AI kya hai?",
+            "hindi": "AI क्या है?"
+        },
+        "answer": {
+            "english": "Artificial Intelligence (AI) is the simulation of human intelligence in machines.",
+            "hinglish": "Artificial Intelligence (AI) machineon mein manav buddhi ka anukaran hai.",
+            "hindi": "आर्टिफिशियल इंटेलिजेंस (AI) मशीनों में मानव बुद्धि का अनुकरण है।"
+        }
+    },
+    {
+        "id": 7,
+        "question": {
+            "english": "What is IEPF?",
+            "hinglish": "IEPF kya hai?",
+            "hindi": "IEPF क्या है?"
+        },
+        "answer": {
+            "english": "The Investor Education and Protection Fund (IEPF) is a fund established by the Government of India to protect the interests of investors and increase awareness. It mainly includes dividends, shares, and other amounts that have accumulated due to being unclaimed for seven years.",
+            "hinglish": "Investor Education and Protection Fund (IEPF) Bharat Sarkar dwara niveshakon ke hiton ki raksha aur jagrukta badhane ke liye sthapit ek nidhi hai. Ismein mukhya roop se ve labhansh, shares aur anya rashiyan shamil hoti hain jo saat varshon tak dava na kiye jaane ke karan sanchit ho jaati hain.",
+            "hindi": "Investor Education and Protection Fund (IEPF) भारत सरकार द्वारा निवेशकों के हितों की रक्षा और जागरूकता बढ़ाने के लिए स्थापित एक निधि है। इसमें मुख्य रूप से वे लाभांश, शेयर और अन्य राशियाँ शामिल होती हैं जो सात वर्षों तक दावा न किए जाने के कारण संचित हो जाती हैं।"
+        }
+    },
+    {
+        "id": 8,
+        "question": {
+            "english": "Why should companies transfer shares to IEPF?",
+            "hinglish": "Companies ko shares IEPF mein kyon transfer karne chahiye?",
+            "hindi": "कंपनियों को शेयर IEPF में क्यों ट्रांसफर करने चाहिए?"
+        },
+        "answer": {
+            "english": "Companies are legally bound under Section 124 of the Companies Act, 2013 to transfer shares to IEPF if no claim has been made on them for seven years. This ensures better governance and protects the interests of investors.",
+            "hinglish": "Companies Companies Adhiniyam, 2013 ki Dhara 124 ke antargat kanooni roop se badhya hoti hain ki yadi shares par saat varshon tak koi dava nahi kiya gaya ho to unhein IEPF mein transfer kiya jaye. Isse behtar governance sunishchit hoti hai aur niveshakon ke hit surakshit rehte hain.",
+            "hindi": "कंपनियाँ कंपनियों अधिनियम, 2013 की धारा 124 के अंतर्गत कानूनी रूप से बाध्य होती हैं कि यदि शेयरों पर सात वर्षों तक कोई दावा नहीं किया गया हो तो उन्हें IEPF में ट्रांसफर किया जाए। इससे बेहतर गवर्नेंस सुनिश्चित होती है और निवेशकों के हित सुरक्षित रहते हैं।"
+        }
+    },
+    {
+        "id": 9,
+        "question": {
+            "english": "Who operates the IEPF Authority?",
+            "hinglish": "IEPF Pradhikaran ka sanchalan kaun karta hai?",
+            "hindi": "IEPF प्राधिकरण का संचालन कौन करता है?"
+        },
+        "answer": {
+            "english": "The IEPF Authority is operated by the Ministry of Corporate Affairs, Government of India.",
+            "hinglish": "IEPF Pradhikaran ka sanchalan Bharat Sarkar ke Corporate Karya Mantralaya (Ministry of Corporate Affairs) dwara kiya jata hai.",
+            "hindi": "IEPF प्राधिकरण का संचालन भारत सरकार के कॉर्पोरेट कार्य मंत्रालय (Ministry of Corporate Affairs) द्वारा किया जाता है।"
+        }
+    },
+    {
+        "id": 10,
+        "question": {
+            "english": "Are IEPF shares held by the company?",
+            "hinglish": "Kya IEPF shares company ke paas hote hain?",
+            "hindi": "क्या IEPF शेयर कंपनी के पास होते हैं?"
+        },
+        "answer": {
+            "english": "No, once the shares are transferred to the IEPF, they are not with the company but go into the custody of the IEPF Authority.",
+            "hinglish": "Nahi, ek baar jab shares IEPF ko transfer ho jaate hain to ve company ke paas nahi rehte, balki IEPF Pradhikaran ki custody mein chale jaate hain.",
+            "hindi": "नहीं, एक बार जब शेयर IEPF को ट्रांसफर हो जाते हैं तो वे कंपनी के पास नहीं रहते, बल्कि IEPF प्राधिकरण की कस्टडी में चले जाते हैं।"
+        }
+    },
+    {
+        "id": 11,
+        "question": {
+            "english": "When are shares transferred to the IEPF account?",
+            "hinglish": "Shares kab IEPF khate mein transfer hote hain?",
+            "hindi": "शेयर कब IEPF खाते में ट्रांसफर होते हैं?"
+        },
+        "answer": {
+            "english": "When a dividend or share has remained unclaimed for seven years, it is transferred to the IEPF account. This period begins from the date the dividend was declared or the shares became eligible for transfer.",
+            "hinglish": "Jab kisi labhansh ya share par saat varshon tak koi dava nahi kiya gaya ho, tab ve IEPF khate mein transfer kar diye jaate hain. Yah avadhi us tithi se shuru hoti hai jab labhansh ghoshit kiya gaya tha ya shares transfer ke yogya hue the.",
+            "hindi": "जब किसी लाभांश या शेयर पर सात वर्षों तक कोई दावा नहीं किया गया हो, तब वे IEPF खाते में ट्रांसफर कर दिए जाते हैं। यह अवधि उस तिथि से शुरू होती है जब लाभांश घोषित किया गया था या शेयर ट्रांसफर के योग्य हुए थे।"
+        }
+    },
+    {
+        "id": 12,
+        "question": {
+            "english": "If shares are transferred to IEPF, what is the time limit to claim them?",
+            "hinglish": "Yadi shares IEPF mein transfer ho jaein to unhein claim karne ki samayasima kya hai?",
+            "hindi": "यदि शेयर IEPF में ट्रांसफर हो जाएं तो उन्हें क्लेम करने की समयसीमा क्या है?"
+        },
+        "answer": {
+            "english": "Investors can claim their shares from IEPF at any time; there is no fixed time limit.",
+            "hinglish": "Niveshak IEPF se apne shares kabhi bhi claim kar sakte hain, iski koi nirdharit samayasima nahi hai.",
+            "hindi": "निवेशक IEPF से अपने शेयर कभी भी क्लेम कर सकते हैं, इसकी कोई निर्धारित समयसीमा नहीं है।"
+        }
+    },
+    {
+        "id": 13,
+        "question": {
+            "english": "What are Unclaimed Shares?",
+            "hinglish": "Unclaimed Shares kya hote hain?",
+            "hindi": "Unclaimed Shares क्या होते हैं?"
+        },
+        "answer": {
+            "english": "Unclaimed Shares are shares that have not been claimed by the shareholder. This can happen due to death, change of address, or loss of the share certificate.",
+            "hinglish": "Unclaimed Shares ve shares hote hain jin par shareधारक dwara dava nahi kiya gaya ho. Aisa mrityu, pata badalne ya share certificate kho jaane ke karan ho sakta hai.",
+            "hindi": "Unclaimed Shares वे शेयर होते हैं जिन पर शेयरधारक द्वारा दावा नहीं किया गया हो। ऐसा मृत्यु, पता बदलने या शेयर सर्टिफिकेट खो जाने के कारण हो सकता है।"
+        }
+    },
+    {
+        "id": 14,
+        "question": {
+            "english": "What is Unclaimed Dividend?",
+            "hinglish": "Unclaimed Dividend kya hota hai?",
+            "hindi": "Unclaimed Dividend क्या होता है?"
+        },
+        "answer": {
+            "english": "Unclaimed Dividend is the dividend that a company has declared but the shareholder has not received within the specified time.",
+            "hinglish": "Unclaimed Dividend wah labhansh hota hai jise company ne ghoshit kiya ho lekin shareधारक ne nirdisht samay ke bhitar prapt nahi kiya ho.",
+            "hindi": "Unclaimed Dividend वह लाभांश होता है जिसे कंपनी ने घोषित किया हो लेकिन शेयरधारक ने निर्दिष्ट समय के भीतर प्राप्त नहीं किया हो।"
+        }
+    },
+    {
+        "id": 15,
+        "question": {
+            "english": "What are Physical Shares?",
+            "hinglish": "Physical Shares kya hote hain?",
+            "hindi": "Physical Shares क्या होते हैं?"
+        },
+        "answer": {
+            "english": "Physical Shares are shares that are issued in the form of paper certificates. These are different from demat shares which are held in electronic form.",
+            "hinglish": "Physical Shares ve shares hote hain jo kagaz ke praman patra ke roop mein jari kiye jaate hain. Ye demat shares se alag hote hain jo electronic roop mein rakhe jaate hain.",
+            "hindi": "Physical Shares वे शेयर होते हैं जो कागज के प्रमाणपत्र के रूप में जारी किए जाते हैं। ये डिमैट शेयरों से अलग होते हैं जो इलेक्ट्रॉनिक रूप में रखे जाते हैं।"
+        }
+    },
+    {
+        "id": 16,
+        "question": {
+            "english": "When are shares transferred to a Suspense Account?",
+            "hinglish": "Shares Suspense Account mein kab transfer hote hain?",
+            "hindi": "शेयर Suspense Account में कब ट्रांसफर होते हैं?"
+        },
+        "answer": {
+            "english": "If dividends have not been claimed for seven or more consecutive years, the shares are transferred to the Suspense Account. This process is in accordance with the IEPF rules.",
+            "hinglish": "Yadi lagatar saat varshon ya usse adhik samay tak labhansh ka dava nahi kiya gaya ho, to shares Suspense Account mein transfer kar diye jaate hain. Yah prakriya IEPF niyamon ke anusar hoti hai.",
+            "hindi": "यदि लगातार सात वर्षों या उससे अधिक समय तक लाभांश का दावा नहीं किया गया हो, तो शेयर Suspense Account में ट्रांसफर कर दिए जाते हैं। यह प्रक्रिया IEPF नियमों के अनुसार होती है।"
+        }
+    },
+    {
+        "id": 17,
+        "question": {
+            "english": "What is the Face Value of a share?",
+            "hinglish": "Share ki Face Value kya hoti hai?",
+            "hindi": "शेयर की Face Value क्या होती है?"
+        },
+        "answer": {
+            "english": "Face Value is the original value at which a share is first issued by the company. It is also called the nominal value or par value.",
+            "hinglish": "Face Value wah mool moolya hota hai jis par share ko company dwara pahli baar jari kiya gaya hota hai. Ise namamatra moolya ya par moolya bhi kaha jata hai.",
+            "hindi": "Face Value वह मूल मूल्य होता है जिस पर शेयर को कंपनी द्वारा पहली बार जारी किया गया होता है। इसे नाममात्र मूल्य या पार मूल्य भी कहा जाता है।"
+        }
+    },
+    {
+        "id": 18,
+        "question": {
+            "english": "If a company splits the Face Value, does the number of shares increase?",
+            "hinglish": "Yadi company ne Face Value ko Split kiya ho to kya shares ki sankhya badh jaati hai?",
+            "hindi": "यदि कंपनी ने Face Value को Split किया हो तो क्या शेयरों की संख्या बढ़ जाती है?"
+        },
+        "answer": {
+            "english": "Yes, when a company splits the Face Value (e.g., a ₹10 share into two ₹5 shares), the number of shares increases proportionally but the total value remains the same.",
+            "hinglish": "Haan, jab company Face Value ko Split karti hai (jaise ₹10 ka share do ₹5 ke shares mein), to shares ki sankhya anupatik roop se badh jaati hai lekin kul moolya wahi rehta hai.",
+            "hindi": "हाँ, जब कंपनी Face Value को Split करती है (जैसे ₹10 का शेयर दो ₹5 के शेयरों में), तो शेयरों की संख्या अनुपातिक रूप से बढ़ जाती है लेकिन कुल मूल्य वही रहता है।"
+        }
+    },
+    {
+        "id": 19,
+        "question": {
+            "english": "If a company has declared a Bonus Issue, does the number of shares increase?",
+            "hinglish": "Yadi company ne Bonus Issue ghoshit ki ho to kya shares ki sankhya badhti hai?",
+            "hindi": "यदि कंपनी ने Bonus Issue घोषित की हो तो क्या शेयरों की संख्या बढ़ती है?"
+        },
+        "answer": {
+            "english": "Yes, in a Bonus Issue, the company gives additional shares to existing shareholders for free, based on their holdings. This increases the number of shares each shareholder holds.",
+            "hinglish": "Haan, Bonus Issue mein company maujuda shareholders ko unke holding ke aadhar par atirikt shares muft mein deti hai. Isse har shareधारक ke paas shares ki sankhya badh jaati hai.",
+            "hindi": "हाँ, Bonus Issue में कंपनी मौजूदा शेयरधारकों को उनके होल्डिंग के आधार पर अतिरिक्त शेयर मुफ्त में देती है। इससे हर शेयरधारक के पास शेयरों की संख्या बढ़ जाती है।"
+        }
+    },
+    {
+        "id": 20,
+        "question": {
+            "english": "Can we claim shares by directly filling the IEPF form?",
+            "hinglish": "Kya hum seedhe IEPF form bharkar shares claim kar sakte hain?",
+            "hindi": "क्या हम सीधे IEPF फॉर्म भरकर शेयर क्लेम कर सकते हैं?"
+        },
+        "answer": {
+            "english": "Yes, you can directly claim your shares or dividends by filling the IEPF-5 form through the IEPF website.",
+            "hinglish": "Haan, aap seedhe IEPF-5 form bharkar IEPF website ke madhyam se apne shares ya labhansh ka dava kar sakte hain.",
+            "hindi": "हाँ, आप सीधे IEPF-5 फॉर्म भरकर IEPF वेबसाइट के माध्यम से अपने शेयर या लाभांश का दावा कर सकते हैं।"
+        }
+    },
+    {
+        "id": 21,
+        "question": {
+            "english": "What should be done for my father/grandfather's shares?",
+            "hinglish": "Apne pita/dada ke shares ke liye kya karna chahiye?",
+            "hindi": "अपने पिता/दादा के शेयरों के लिए क्या करना चाहिए?"
+        },
+        "answer": {
+            "english": "If the shares are still in physical form and have not been claimed for a long time, you first need to get them transferred to your name through a legal process (like a will or succession certificate). After that, you can claim them from the company or IEPF.",
+            "hinglish": "Yadi shares abhi bhi physical form mein hain aur lambe samay se claim nahi kiye gaye hain, to aapko pehle kanooni prakriya (jaise vasiyat ya uttradhikar praman patra) ke madhyam se unhein apne naam par transfer karana hoga. Uske baad aap company ya IEPF se unhein claim kar sakte hain.",
+            "hindi": "यदि शेयर अभी भी फिजिकल फॉर्म में हैं और लंबे समय से क्लेम नहीं किए गए हैं, तो आपको पहले कानूनी प्रक्रिया (जैसे वसीयत या उत्तराधिकार प्रमाणपत्र) के माध्यम से उन्हें अपने नाम पर ट्रांसफर कराना होगा। उसके बाद आप कंपनी या IEPF से उन्हें क्लेम कर सकते हैं।"
+        }
+    },
+    {
+        "id": 22,
+        "question": {
+            "english": "Who is an RTA?",
+            "hinglish": "RTA kaun hota hai?",
+            "hindi": "RTA कौन होता है?"
+        },
+        "answer": {
+            "english": "RTA stands for Registrar and Transfer Agent. Companies appoint them to maintain shareholder records and for tasks like share transfer and dividend payments.",
+            "hinglish": "RTA ka matlab Registrar and Transfer Agent hota hai. Companies inhein shareधारakon ke records ko banaye rakhne aur share transfer, labhansh bhugtan jaise karyon ke liye नियुक्त karti hain.",
+            "hindi": "RTA का मतलब Registrar and Transfer Agent होता है। कंपनियाँ इन्हें शेयरधारकों के रिकॉर्ड को बनाए रखने और शेयर ट्रांसफर, लाभांश भुगतान जैसे कार्यों के लिए नियुक्त करती हैं।"
+        }
+    },
+    {
+        "id": 23,
+        "question": {
+            "english": "What does an RTA do?",
+            "hinglish": "RTA kya karta hai?",
+            "hindi": "RTA क्या करता है?"
+        },
+        "answer": {
+            "english": "The main responsibilities of an RTA are:\n- Maintenance of shareholder records\n- Share transfer and transmission process\n- Dividend payment\n- Issuing physical share certificates\n- Resolving shareholder complaints",
+            "hinglish": "RTA ki mukhya zimmedariyan hain:\n- Shareधारakon ke records ka rakh-rakhav\n- Share transfer wa transmission ki prakriya\n- Labhansh bhugtan\n- Physical share certificate jari karna\n- Shareधारakon ki shikayaton ka samadhan karna",
+            "hindi": "RTA की मुख्य जिम्मेदारियाँ हैं:\n- शेयरधारकों के रिकॉर्ड का रख-रखाव\n- शेयर ट्रांसफर व ट्रांसमिशन की प्रक्रिया\n- लाभांश भुगतान\n- फिजिकल शेयर सर्टिफिकेट जारी करना\n- शेयरधारकों की शिकायतों का समाधान करना"
+        }
+    },
+    {
+        "id": 24,
+        "question": {
+            "english": "What is a Dividend Warrant?",
+            "hinglish": "Dividend Warrant kya hota hai?",
+            "hindi": "Dividend Warrant क्या होता है?"
+        },
+        "answer": {
+            "english": "A Dividend Warrant is a document issued by the company to the shareholder for the payment of a dividend. It is a type of check that can be deposited in a bank.",
+            "hinglish": "Dividend Warrant wah dastavej hota hai jise company labhansh ke bhugtan hetu shareधारक ko jari karti hai. Yah ek tarah ka check hota hai jise bank mein jama kiya ja sakta hai.",
+            "hindi": "Dividend Warrant वह दस्तावेज होता है जिसे कंपनी लाभांश के भुगतान हेतु शेयरधारक को जारी करती है। यह एक तरह का चेक होता है जिसे बैंक में जमा किया जा सकता है।"
+        }
+    },
+    {
+        "id": 25,
+        "question": {
+            "english": "What to do if Folio Number is not available but Dividend Warrant is?",
+            "hinglish": "Yadi Folio Number uplabdh na ho par Dividend Warrant ho to kya karein?",
+            "hindi": "यदि Folio Number उपलब्ध न हो पर Dividend Warrant हो तो क्या करें?"
+        },
+        "answer": {
+            "english": "You should contact the company's RTA and present the Dividend Warrant. They can find your Folio Number based on that information.",
+            "hinglish": "Aap company ke RTA se sampark karein aur Dividend Warrant prastut karein. Ve us jankari ke aadhar par aapka Folio Number pata kar sakte hain.",
+            "hindi": "आप कंपनी के RTA से संपर्क करें और Dividend Warrant प्रस्तुत करें। वे उस जानकारी के आधार पर आपका Folio Number पता कर सकते हैं।"
+        }
+    },
+    {
+        "id": 26,
+        "question": {
+            "english": "What is a Folio Number?",
+            "hinglish": "Folio Number kya hota hai?",
+            "hindi": "Folio Number क्या होता है?"
+        },
+        "answer": {
+            "english": "A Folio Number is a unique identification number given to each shareholder in the company's records. It is used to track their shareholding.",
+            "hinglish": "Folio Number ek advitiya pahchan sankhya hoti hai jo pratyek shareधारक ko company ke record mein di jaati hai. Isse unke share holding ko track kiya ja sakta hai.",
+            "hindi": "Folio Number एक अद्वितीय पहचान संख्या होती है जो प्रत्येक शेयरधारक को कंपनी के रिकॉर्ड में दी जाती है। इससे उनके शेयर होल्डिंग को ट्रैक किया जा सकता है।"
+        }
+    },
+    {
+        "id": 27,
+        "question": {
+            "english": "What is a certificate number?",
+            "hinglish": "Praman patra sankhya kya hai?",
+            "hindi": "प्रमाणपत्र संख्या क्या है?"
+        },
+        "answer": {
+            "english": "A certificate number is a unique number assigned to each physical share certificate. It helps in the identification and tracking of the certificate.",
+            "hinglish": "Praman patra sankhya pratyek bhautik share praman patra ko di gayi ek advitiya sankhya hoti hai. Yah praman patra ki pahchan aur tracking mein sahayak hoti hai.",
+            "hindi": "प्रमाणपत्र संख्या प्रत्येक भौतिक शेयर प्रमाणपत्र को दी गई एक अद्वितीय संख्या होती है। यह प्रमाणपत्र की पहचान और ट्रैकिंग में सहायक होती है।"
+        }
+    },
+    {
+        "id": 28,
+        "question": {
+            "english": "What is the first step to claim shares?",
+            "hinglish": "Share claim karne ke liye pehla kadam kya hai?",
+            "hindi": "शेयर क्लेम करने के लिए पहला कदम क्या है?"
+        },
+        "answer": {
+            "english": "The first step is to know where your shares are (with the company, in a suspense account, or transferred to IEPF). After this, collect the relevant documents and update your KYC.",
+            "hinglish": "Pehla kadam yah janna hai ki aapke shares kahan hain (company ke paas, suspense khate mein ya IEPF mein transfer ho chuke hain). Iske baad sambandhit dastavej ekatr karein aur KYC update karayein.",
+            "hindi": "पहला कदम यह जानना है कि आपके शेयर कहाँ हैं (कंपनी के पास, सस्पेंस खाते में या IEPF में ट्रांसफर हो चुके हैं)। इसके बाद संबंधित दस्तावेज़ एकत्र करें और KYC अपडेट कराएं।"
+        }
+    },
+    {
+        "id": 29,
+        "question": {
+            "english": "What is KYC Update? What documents are required for it?",
+            "hinglish": "KYC update kya hai? Iske liye kaun-kaun se dastavej dene hote hain?",
+            "hindi": "KYC अपडेट क्या है? इसके लिए कौन-कौन से दस्तावेज़ देने होते हैं?"
+        },
+        "answer": {
+            "english": "KYC (Know Your Customer) update is a process to verify the identity and address of the investor. Required documents:\n- Identity proof (PAN card, Aadhaar card, Voter ID etc.)\n- Address proof (Aadhaar card, passport, electricity bill etc.)\n- Canceled check or bank statement\n- Proof of shareholding (share certificate, dividend warrant etc.)",
+            "hinglish": "KYC (Know Your Customer) update ek prakriya hai jisse niveshak ki pahchan aur pata satyapit kiya jata hai. Aavashyak dastavej:\n- Pahchan praman (PAN card, Aadhaar card, Voter ID aadi)\n- Pata praman (Aadhaar card, passport, bijli ka bill aadi)\n- Rad kiye gaye check ya bank vivaran\n- Share dharita ka praman (share certificate, dividend warrant aadi)",
+            "hindi": "KYC (Know Your Customer) अपडेट एक प्रक्रिया है जिससे निवेशक की पहचान और पता सत्यापित किया जाता है। आवश्यक दस्तावेज़:\n- पहचान प्रमाण (PAN कार्ड, आधार कार्ड, वोटर ID आदि)\n- पता प्रमाण (आधार कार्ड, पासपोर्ट, बिजली का बिल आदि)\n- रद्द चेक या बैंक विवरण\n- शेयरधारिता का प्रमाण (शेयर सर्टिफिकेट, डिविडेंड वारंट आदि)"
+        }
+    },
+    {
+        "id": 30,
+        "question": {
+            "english": "Is a demat account mandatory for claiming shares?",
+            "hinglish": "Kya share claim karne ke liye demat khata anivary hai?",
+            "hindi": "क्या शेयर क्लेम करने के लिए डिमैट खाता अनिवार्य है?"
+        },
+        "answer": {
+            "english": "Yes, a demat account is now mandatory to claim shares from IEPF. Upon approval, the shares are transferred to your demat account.",
+            "hinglish": "Haan, ab IEPF se shares claim karne ke liye demat khata anivary hai. Claim swikrit hone par shares aapke demat khate mein transfer kiye jaate hain.",
+            "hindi": "हाँ, अब IEPF से शेयर क्लेम करने के लिए डिमैट खाता अनिवार्य है। क्लेम स्वीकृत होने पर शेयर आपके डिमैट खाते में ट्रांसफर किए जाते हैं।"
+        }
+    },
+    {
+        "id": 31,
+        "question": {
+            "english": "What is a Client Master List?",
+            "hinglish": "Client Master List kya hoti hai?",
+            "hindi": "क्लाइंट मास्टर लिस्ट क्या होती है?"
+        },
+        "answer": {
+            "english": "A Client Master List is a document maintained by the Depository Participant (DP), which contains the personal information, PAN, address, and account details of the demat account holder.",
+            "hinglish": "Client Master List ek dastavej hota hai jise Depository Participant (DP) dwara banaye rakha jata hai, jismein demat account dharak ki vyaktigat jankari, PAN, pata aur khata vivaran shamil hota hai.",
+            "hindi": "क्लाइंट मास्टर लिस्ट एक दस्तावेज़ होता है जिसे डिपॉजिटरी पार्टिसिपेंट (DP) द्वारा बनाए रखा जाता है, जिसमें डिमैट अकाउंट धारक की व्यक्तिगत जानकारी, PAN, पता और खाता विवरण शामिल होता है।"
+        }
+    },
+    {
+        "id": 32,
+        "question": {
+            "english": "What happens to the unclaimed dividend amount?",
+            "hinglish": "Aprapt labhansh rashi ka kya hota hai?",
+            "hindi": "अप्राप्त लाभांश राशि का क्या होता है?"
+        },
+        "answer": {
+            "english": "If a dividend is not received by the shareholder within the specified time, the amount is transferred to the IEPF after seven years. The beneficiary can get this amount back by filling out a proper claim form.",
+            "hinglish": "Yadi koi labhansh shareधारक dwara nirdharit samay mein prapt nahi kiya jata hai, to wah rashi saat varshon ke baad IEPF mein transfer kar di jaati hai. Labharthi is rashi ko uchit dava patra bharkar wapas prapt kar sakta hai.",
+            "hindi": "यदि कोई लाभांश शेयरधारक द्वारा निर्धारित समय में प्राप्त नहीं किया जाता है, तो वह राशि सात वर्षों के बाद IEPF में ट्रांसफर कर दी जाती है। लाभार्थी इस राशि को उचित दावा पत्र भरकर वापस प्राप्त कर सकता है।"
+        }
+    },
+    {
+        "id": 33,
+        "question": {
+            "english": "How and where to open a demat account?",
+            "hinglish": "Demat khata kaise aur kahan kholein?",
+            "hindi": "डिमैट खाता कैसे और कहाँ खोलें?"
+        },
+        "answer": {
+            "english": "You can open a demat account through any SEBI-registered Depository Participant (DP). This process can be done online or offline and requires KYC documents, forms, and consent.",
+            "hinglish": "Aap kisi SEBI-panjikrit Depository Participant (DP) ke madhyam se demat khata khol sakte hain. Yah prakriya online ya offline ho sakti hai aur iske liye KYC dastavej, form aur sahmati ki aavashyakta hoti hai.",
+            "hindi": "आप किसी SEBI-पंजीकृत डिपॉजिटरी पार्टिसिपेंट (DP) के माध्यम से डिमैट खाता खोल सकते हैं। यह प्रक्रिया ऑनलाइन या ऑफलाइन हो सकती है और इसके लिए KYC दस्तावेज़, फॉर्म और सहमति की आवश्यकता होती है।"
+        }
+    },
+    {
+        "id": 34,
+        "question": {
+            "english": "If shares are held jointly, is a demat account in joint names necessary? How many holders can there be in one demat account?",
+            "hinglish": "Yadi shares sanyukt roop se hold kiye gaye hain to kya sanyukt naam mein demat khata avashyak hai? Ek demat khate mein kitne dharak ho sakte hain?",
+            "hindi": "यदि शेयर संयुक्त रूप से होल्ड किए गए हैं तो क्या संयुक्त नाम में डिमैट खाता आवश्यक है? एक डिमैट खाते में कितने धारक हो सकते हैं?"
+        },
+        "answer": {
+            "english": "Yes, for joint shares, the same people who hold the shares jointly must open a demat account. Generally, 2-3 individuals can jointly hold a demat account.",
+            "hinglish": "Haan, sanyukt shares ke liye wahi vyakti sanyukt roop se demat khata kholein jinke naam par shares hain. Aam taur par 2-3 vyakti ek demat khata sanyukt roop se hold kar sakte hain.",
+            "hindi": "हाँ, संयुक्त शेयरों के लिए वही व्यक्ति संयुक्त रूप से डिमैट खाता खोलें जिनके नाम पर शेयर हैं। आम तौर पर 2-3 व्यक्ति एक डिमैट खाता संयुक्त रूप से होल्ड कर सकते हैं।"
+        }
+    },
+    {
+        "id": 35,
+        "question": {
+            "english": "How to download Client Master List from a demat account?",
+            "hinglish": "Demat khate se Client Master List kaise download karein?",
+            "hindi": "डिमैट खाते से क्लाइंट मास्टर लिस्ट कैसे डाउनलोड करें?"
+        },
+        "answer": {
+            "english": "You can download the Client Master List by visiting your DP's website or portal or by contacting customer service. The process depends on the DP.",
+            "hinglish": "Aap apne DP ki website ya portal par jakar Client Master List download kar sakte hain ya grahak sewa se sampark karke prapt kar sakte hain. Prakriya DP par nirbhar karti hai.",
+            "hindi": "आप अपने DP की वेबसाइट या पोर्टल पर जाकर क्लाइंट मास्टर लिस्ट डाउनलोड कर सकते हैं या ग्राहक सेवा से संपर्क करके प्राप्त कर सकते हैं। प्रक्रिया DP पर निर्भर करती है।"
+        }
+    },
+    {
+        "id": 36,
+        "question": {
+            "english": "What are the basic documents required for NRIs?",
+            "hinglish": "NRI ke liye aavashyak mool dastavej kya hain?",
+            "hindi": "NRI के लिए आवश्यक मूल दस्तावेज़ क्या हैं?"
+        },
+        "answer": {
+            "english": "NRIs have to submit a PAN card, foreign and Indian address proof (if applicable), passport, visa details, PIO/OCI card (if applicable), and other relevant documents.",
+            "hinglish": "NRI ko PAN card, videshi aur Bharatiya pata praman (yadi lagoo ho), passport, visa vivaran, PIO/OCI card (yadi lagoo ho), aur anya prasangik dastavej prastut karne hote hain.",
+            "hindi": "NRI को PAN कार्ड, विदेशी और भारतीय पता प्रमाण (यदि लागू हो), पासपोर्ट, वीजा विवरण, PIO/OCI कार्ड (यदि लागू हो), और अन्य प्रासंगिक दस्तावेज़ प्रस्तुत करने होते हैं।"
+        }
+    },
+    {
+        "id": 37,
+        "question": {
+            "english": "What is Form ISR 1?",
+            "hinglish": "ISR 1 form kya hai?",
+            "hindi": "ISR 1 फॉर्म क्या है?"
+        },
+        "answer": {
+            "english": "Form ISR-1 is an investor service request form used to update PAN, KYC details or nomination, especially for securities held in physical form.",
+            "hinglish": "Form ISR-1 ek niveshak sewa anurodh form hai jiska upyog PAN, KYC vivaran ya namankan update karne ke liye kiya jata hai, vishesh roop se bhautik form mein rakhi gayi pratibhutiyon ke liye.",
+            "hindi": "फॉर्म ISR-1 एक निवेशक सेवा अनुरोध फॉर्म है जिसका उपयोग PAN, KYC विवरण या नामांकन अपडेट करने के लिए किया जाता है, विशेष रूप से भौतिक फॉर्म में रखी गई प्रतिभूतियों के लिए।"
+        }
+    },
+    {
+        "id": 38,
+        "question": {
+            "english": "What is Form ISR 2? Does it have to be verified by a bank manager?",
+            "hinglish": "ISR 2 form kya hai? Kya ise bank manager se satyapit karana hota hai?",
+            "hindi": "ISR 2 फॉर्म क्या है? क्या इसे बैंक मैनेजर से सत्यापित कराना होता है?"
+        },
+        "answer": {
+            "english": "Form ISR-2 is a bank form that authenticates the signature of the security holder. The bank manager verifies that the signature matches the one registered with the bank.",
+            "hinglish": "Form ISR-2 ek bank form hai jo pratibhuti dharak ke hastakshar ko pramanit karta hai. Bank manager form ko satyapit karta hai ki bank mein darj hastakshar se mel khata hai.",
+            "hindi": "फॉर्म ISR-2 एक बैंक फॉर्म है जो प्रतिभूति धारक के हस्ताक्षर को प्रमाणित करता है। बैंक मैनेजर फॉर्म को सत्यापित करता है कि बैंक में दर्ज हस्ताक्षर से मेल खाता है।"
+        }
+    },
+    {
+        "id": 39,
+        "question": {
+            "english": "Who can be a nominee?",
+            "hinglish": "Namankit vyakti kaun ho sakta hai?",
+            "hindi": "नामांकित व्यक्ति कौन हो सकता है?"
+        },
+        "answer": {
+            "english": "A nominee can be any family member, friend, or trusted person. The person making the nomination is the shareholder or account holder.",
+            "hinglish": "Namankit vyakti koi bhi parivarik sadasya, mitra ya vishwasniya vyakti ho sakta hai. Namankan karne wala vyakti shareधारक ya khata dharak hota hai.",
+            "hindi": "नामांकित व्यक्ति कोई भी पारिवारिक सदस्य, मित्र या विश्वसनीय व्यक्ति हो सकता है। नामांकन करने वाला व्यक्ति शेयरधारक या खाता धारक होता है।"
+        }
+    },
+    {
+        "id": 40,
+        "question": {
+            "english": "What is Form ISR 3?",
+            "hinglish": "ISR 3 form kya hai?",
+            "hindi": "ISR 3 फॉर्म क्या है?"
+        },
+        "answer": {
+            "english": "Form ISR-3 is a declaration form used by an investor to indicate their option not to nominate, especially for physical securities.",
+            "hinglish": "Form ISR-3 ek ghoshna form hai jiska upyog niveshak dwara namankan na karne ke vikalp ko darshane ke liye kiya jata hai, vishesh roop se bhautik pratibhutiyon ke liye.",
+            "hindi": "फॉर्म ISR-3 एक घोषणा फॉर्म है जिसका उपयोग निवेशक द्वारा नामांकन न करने के विकल्प को दर्शाने के लिए किया जाता है, विशेष रूप से भौतिक प्रतिभूतियों के लिए।"
+        }
+    },
+    {
+        "id": 41,
+        "question": {
+            "english": "Is Form SH 13 for registering a nominee for a folio number?",
+            "hinglish": "Kya SH 13 form folio number ke liye namankit vyakti darj karne ke liye hota hai?",
+            "hindi": "क्या SH 13 फॉर्म फोलियो नंबर के लिए नामांकित व्यक्ति दर्ज करने के लिए होता है?"
+        },
+        "answer": {
+            "english": "Yes, Form SH-13 is used to register a nominee for a specific folio number.",
+            "hinglish": "Haan, Form SH-13 ka upyog kisi vishisht folio number ke liye namankit vyakti darj karne hetu kiya jata hai.",
+            "hindi": "हाँ, फॉर्म SH-13 का उपयोग किसी विशिष्ट फोलियो नंबर के लिए नामांकित व्यक्ति दर्ज करने हेतु किया जाता है।"
+        }
+    },
+    {
+        "id": 42,
+        "question": {
+            "english": "Do we need to submit both Form ISR 3 and SH 13?",
+            "hinglish": "Kya humein dono form ISR 3 aur SH 13 jama karne ki aavashyakta hoti hai?",
+            "hindi": "क्या हमें दोनों फॉर्म ISR 3 और SH 13 जमा करने की आवश्यकता होती है?"
+        },
+        "answer": {
+            "english": "No, you have to submit either SH-13 or ISR-3, depending on whether you want to make a nomination or not.",
+            "hinglish": "Nahi, aapko ya to SH-13 ya ISR-3 mein se ek form jama karna hota hai, yah is par nirbhar karta hai ki aap namankan karna chahte hain ya nahi.",
+            "hindi": "नहीं, आपको या तो SH-13 या ISR-3 में से एक फॉर्म जमा करना होता है, यह इस पर निर्भर करता है कि आप नामांकन करना चाहते हैं या नहीं।"
+        }
+    },
+    {
+        "id": 43,
+        "question": {
+            "english": "What documents are required if the holder's surname changes?",
+            "hinglish": "Yadi dharak ke upnaam (surname) mein parivartan ho to kaun-kaun se dastavej aavashyak hain?",
+            "hindi": "यदि धारक के उपनाम (surname) में परिवर्तन हो तो कौन-कौन से दस्तावेज़ आवश्यक हैं?"
+        },
+        "answer": {
+            "english": "The required documents include old share certificates, marriage certificate (if a married woman), Gazette notification (if applicable), identity proof, address proof, and a letter for the change.",
+            "hinglish": "Aavashyak dastavejon mein purane share praman patra, vivah praman patra (yadi vivahit mahila ho), rajpatra adhisuchana (yadi lagoo ho), pahchan praman, pata praman aur parivartan hetu ek patra shamil hote hain.",
+            "hindi": "आवश्यक दस्तावेज़ों में पुराने शेयर प्रमाणपत्र, विवाह प्रमाणपत्र (यदि विवाहित महिला हो), राजपत्र अधिसूचना (यदि लागू हो), पहचान प्रमाण, पता प्रमाण और परिवर्तन हेतु एक पत्र शामिल होते हैं।"
+        }
+    },
+    {
+        "id": 44,
+        "question": {
+            "english": "Is a marriage certificate a valid document for a woman's name change after marriage?",
+            "hinglish": "Kya vivah praman patra vivah ke baad mahila ke naam parivartan ke liye manya dastavej hai?",
+            "hindi": "क्या विवाह प्रमाणपत्र विवाह के बाद महिला के नाम परिवर्तन के लिए मान्य दस्तावेज़ है?"
+        },
+        "answer": {
+            "english": "Yes, a marriage certificate is generally considered a valid document for a woman's name change after marriage.",
+            "hinglish": "Haan, vivah ke baad mahila ke naam parivartan ke liye vivah praman patra aam taur par ek vaidh dastavej mana jata hai.",
+            "hindi": "हाँ, विवाह के बाद महिला के नाम परिवर्तन के लिए विवाह प्रमाणपत्र आमतौर पर एक वैध दस्तावेज़ माना जाता है।"
+        }
+    },
+    {
+        "id": 45,
+        "question": {
+            "english": "When is a Gazette notification required for a name change?",
+            "hinglish": "Naam parivartan ke liye rajpatra adhisuchana kab aavashyak hoti hai?",
+            "hindi": "नाम परिवर्तन के लिए राजपत्र अधिसूचना कब आवश्यक होती है?"
+        },
+        "answer": {
+            "english": "A Gazette notification is required when the name change is for a reason other than marriage, such as personal preference or divorce.",
+            "hinglish": "Rajpatra adhisuchana tab aavashyak hoti hai jab naam mein parivartan vivah ke atirikt kisi anya karan se kiya gaya ho, jaise ki vyaktigat vikalp ya talak.",
+            "hindi": "राजपत्र अधिसूचना तब आवश्यक होती है जब नाम में परिवर्तन विवाह के अतिरिक्त किसी अन्य कारण से किया गया हो, जैसे कि व्यक्तिगत विकल्प या तलाक।"
+        }
+    },
+    {
+        "id": 46,
+        "question": {
+            "english": "Is a married woman's passport with her husband's name a valid proof of name change?",
+            "hinglish": "Kya vivahit mahila ke passport mein pati ka naam hona naam parivartan ka vaidh praman hai?",
+            "hindi": "क्या विवाहित महिला के पासपोर्ट में पति का नाम होना नाम परिवर्तन का वैध प्रमाण है?"
+        },
+        "answer": {
+            "english": "Yes, if the passport contains the husband's name, it is considered a valid proof of name change after marriage.",
+            "hinglish": "Haan, yadi passport mein pati ka naam ho to wah vivah ke baad naam parivartan ka vaidh praman mana jata hai.",
+            "hindi": "हाँ, यदि पासपोर्ट में पति का नाम हो तो वह विवाह के बाद नाम परिवर्तन का वैध प्रमाण माना जाता है।"
+        }
+    },
+    {
+        "id": 47,
+        "question": {
+            "english": "What is Form IEPF-5?",
+            "hinglish": "IEPF-5 form kya hai?",
+            "hindi": "IEPF-5 फॉर्म क्या है?"
+        },
+        "answer": {
+            "english": "IEPF-5 is an online form that investors fill to claim shares or dividends transferred from IEPF. It is available on the Ministry of Corporate Affairs website.",
+            "hinglish": "IEPF-5 ek online form hai jise niveshak IEPF se transfer kiye gayi shares ya labhansh ko claim karne ke liye bharte hain. Yah Ministry of Corporate Affairs ki website par uplabdh hai.",
+            "hindi": "IEPF-5 एक ऑनलाइन फॉर्म है जिसे निवेशक IEPF से ट्रांसफर की गई शेयरों या लाभांश को क्लेम करने के लिए भरते हैं। यह Ministry of Corporate Affairs की वेबसाइट पर उपलब्ध है।"
+        }
+    },
+    {
+        "id": 48,
+        "question": {
+            "english": "Are shares received immediately after filling IEPF-5?",
+            "hinglish": "Kya IEPF-5 bharne ke baad share turant mil jaate hain?",
+            "hindi": "क्या IEPF-5 भरने के बाद शेयर तुरंत मिल जाते हैं?"
+        },
+        "answer": {
+            "english": "No, after filling the IEPF-5 form, the documents are verified and the process takes time to complete. The shares or dividends are transferred to the investor only after all documents are found correct.",
+            "hinglish": "Nahi, IEPF-5 form bharne ke baad dastavejon ki janch hoti hai aur prakriya poori hone mein samay lagta hai. Sabhi dastavej sahi paaye jaane ke baad hi share ya labhansh niveshak ko transfer kiye jaate hain.",
+            "hindi": "नहीं, IEPF-5 फॉर्म भरने के बाद दस्तावेजों की जांच होती है और प्रक्रिया पूरी होने में समय लगता है। सभी दस्तावेज सही पाए जाने के बाद ही शेयर या लाभांश निवेशक को ट्रांसफर किए जाते हैं।"
+        }
+    },
+    {
+        "id": 49,
+        "question": {
+            "english": "To whom should the documents be sent after filling the form?",
+            "hinglish": "Form bharne ke baad kise documents bhejne hote hain?",
+            "hindi": "फॉर्म भरने के बाद किसे डॉक्युमेंट्स भेजने होते हैं?"
+        },
+        "answer": {
+            "english": "After filling the form, all necessary documents have to be sent to the Registrar and Transfer Agent (RTA) of the concerned company.",
+            "hinglish": "Form bharne ke baad sabhi zaroori documents sambandhit company ke Registrar aur Transfer Agent (RTA) ko bhejne hote hain.",
+            "hindi": "फॉर्म भरने के बाद सभी जरूरी डॉक्युमेंट्स संबंधित कंपनी के रजिस्टार और ट्रांसफर एजेंट (RTA) को भेजने होते हैं।"
+        }
+    },
+    {
+        "id": 50,
+        "question": {
+            "english": "Where should the documents be sent?",
+            "hinglish": "Dastavej kahan bhejne hote hain?",
+            "hindi": "दस्तावेज़ कहाँ भेजने होते हैं?"
+        },
+        "answer": {
+            "english": "All documents are sent to the registered office of the company or the address of the Registrar (RTA) as specified in the IEPF guidelines.",
+            "hinglish": "Sabhi dastavej company ke registered office ya Registrar (RTA) ke pate par bheje jaate hain jaisa ki IEPF ki guidelines mein bataya gaya hai.",
+            "hindi": "सभी दस्तावेज कंपनी के रजिस्टर्ड ऑफिस या रजिस्टार (RTA) के पते पर भेजे जाते हैं जैसा कि IEPF की गाइडलाइन्स में बताया गया है।"
+        }
+    },
+    {
+        "id": 51,
+        "question": {
+            "english": "How long does the IEPF claim process take?",
+            "hinglish": "IEPF claim prakriya mein kitna samay lagta hai?",
+            "hindi": "IEPF क्लेम प्रक्रिया में कितना समय लगता है?"
+        },
+        "answer": {
+            "english": "Upon all documents being found correct, the claim process usually takes 60 to 120 days to complete.",
+            "hinglish": "Sabhi dastavej sahi paaye jaane par claim ki prakriya poori hone mein aamtaur par 60 se 120 din tak lag sakte hain.",
+            "hindi": "सभी दस्तावेज सही पाए जाने पर क्लेम की प्रक्रिया पूरी होने में आमतौर पर 60 से 120 दिन तक लग सकते हैं।"
+        }
+    },
+    {
+        "id": 52,
+        "question": {
+            "english": "How to check claim status?",
+            "hinglish": "Claim status kaise check karein?",
+            "hindi": "क्लेम स्टेटस कैसे चेक करें?"
+        },
+        "answer": {
+            "english": "You can check the status of your IEPF claim on the MCA website using your SRN number.",
+            "hinglish": "Aap MCA ki website par jakar apne SRN number ke zariye IEPF claim ka status check kar sakte hain.",
+            "hindi": "आप MCA की वेबसाइट पर जाकर अपने SRN नंबर के जरिए IEPF क्लेम का स्टेटस चेक कर सकते हैं।"
+        }
+    },
+    {
+        "id": 53,
+        "question": {
+            "english": "What is an SRN number?",
+            "hinglish": "SRN number kya hota hai?",
+            "hindi": "SRN नंबर क्या होता है?"
+        },
+        "answer": {
+            "english": "SRN (Service Request Number) is a unique number that is generated after filling the IEPF-5 form. It is used to track the claim status.",
+            "hinglish": "SRN (Service Request Number) ek unique number hota hai jo IEPF-5 form bharne ke baad generate hota hai. Yah claim status track karne ke liye prayog kiya jata hai.",
+            "hindi": "SRN (Service Request Number) एक यूनिक नंबर होता है जो IEPF-5 फॉर्म भरने के बाद जनरेट होता है। यह क्लेम स्टेटस ट्रैक करने के लिए प्रयोग किया जाता है।"
+        }
+    },
+    {
+        "id": 54,
+        "question": {
+            "english": "Can someone else file a claim on my behalf?",
+            "hinglish": "Kya koi aur vyakti meri taraf se claim file kar sakta hai?",
+            "hindi": "क्या कोई और व्यक्ति मेरी तरफ से क्लेम फाइल कर सकता है?"
+        },
+        "answer": {
+            "english": "Yes, if you have authorized them (like a Power of Attorney), that person can file an IEPF claim on your behalf.",
+            "hinglish": "Haan, agar aapne use adhikrit kiya hai (jaise Power of Attorney), to wah vyakti aapki taraf se IEPF claim file kar sakta hai.",
+            "hindi": "हां, अगर आपने उसे अधिकृत किया है (जैसे पावर ऑफ अटॉर्नी), तो वह व्यक्ति आपकी तरफ से IEPF क्लेम फाइल कर सकता है।"
+        }
+    },
+    {
+        "id": 55,
+        "question": {
+            "english": "How to claim after death?",
+            "hinglish": "Mrityu ke baad claim kaise karein?",
+            "hindi": "मृत्यु के बाद क्लेम कैसे करें?"
+        },
+        "answer": {
+            "english": "The legal heir or nominee of the deceased investor has to make the claim with the death certificate, succession certificate, or will.",
+            "hinglish": "Mrit niveshak ke kanooni uttradhikari ya namankit vyakti ko mrityu praman patra, uttradhikar praman patra ya vasiyat ke saath claim karna hota hai.",
+            "hindi": "मृतक निवेशक के कानूनी उत्तराधिकारी या नामांकित व्यक्ति को मृत्यु प्रमाण पत्र, उत्तराधिकार प्रमाण पत्र या वसीयत के साथ क्लेम करना होता है।"
+        }
+    },
+    {
+        "id": 56,
+        "question": {
+            "english": "What is Nomination?",
+            "hinglish": "Namankan (Nomination) kya hai?",
+            "hindi": "नामांकन (Nomination) क्या है?"
+        },
+        "answer": {
+            "english": "Nomination is the process in which a shareholder nominates a person to easily claim their shares or investments after their death.",
+            "hinglish": "Namankan wah prakriya hai jismein ek shareधारक kisi vyakti ko apne shares ya niveshon ka namankit karta hai taki uski mrityu ke baad wahi vyakti aasani se unhein claim kar sake.",
+            "hindi": "नामांकन वह प्रक्रिया है जिसमें एक शेयरधारक किसी व्यक्ति को अपने शेयरों या निवेशों का नामांकित करता है ताकि उसकी मृत्यु के बाद वही व्यक्ति आसानी से उन्हें क्लेम कर सके।"
+        }
+    },
+    {
+        "id": 57,
+        "question": {
+            "english": "How to claim without a succession certificate?",
+            "hinglish": "Bina uttradhikar praman patra ke claim kaise karein?",
+            "hindi": "बिना उत्तराधिकार प्रमाणपत्र के क्लेम कैसे करें?"
+        },
+        "answer": {
+            "english": "If a will or succession certificate is not available, a claim can be made alternatively through court evidence or an affidavit, but this process can be lengthy.",
+            "hinglish": "Agar vasiyat ya uttradhikar praman patra uplabdh nahi hai, to court se sakshya ya affidavit ke madhyam se vaikalpik roop se claim kiya ja sakta hai, lekin yah prakriya lambi ho sakti hai.",
+            "hindi": "अगर वसीयत या उत्तराधिकार प्रमाणपत्र उपलब्ध नहीं है, तो कोर्ट से साक्ष्य या एफिडेविट के माध्यम से वैकल्पिक रूप से क्लेम किया जा सकता है, लेकिन यह प्रक्रिया लंबी हो सकती है।"
+        }
+    },
+    {
+        "id": 58,
+        "question": {
+            "english": "Why can an IEPF claim be rejected?",
+            "hinglish": "IEPF claim reject kyon ho sakta hai?",
+            "hindi": "IEPF क्लेम रिजेक्ट क्यों हो सकता है?"
+        },
+        "answer": {
+            "english": "An IEPF claim can be rejected due to errors in documents, incomplete information, incorrect details, or lack of required papers.",
+            "hinglish": "IEPF claim dastavejon mein truti, apoorn jankari, galat vivaran ya aavashyak kagazon ki kami ke karan reject ho sakta hai.",
+            "hindi": "IEPF क्लेम दस्तावेजों में त्रुटि, अपूर्ण जानकारी, गलत विवरण या आवश्यक कागजों की कमी के कारण रिजेक्ट हो सकता है।"
+        }
+    },
+    {
+        "id": 59,
+        "question": {
+            "english": "What to do if an IEPF claim is rejected?",
+            "hinglish": "IEPF claim reject hone par kya karein?",
+            "hindi": "IEPF क्लेम रिजेक्ट होने पर क्या करें?"
+        },
+        "answer": {
+            "english": "Understand the reason for rejection, make the necessary corrections, and resubmit the form and required documents to the RTA.",
+            "hinglish": "Rejection ka karan samajhkar aavashyak sudhar karein aur dobara form bharein tatha aavashyak dastavej RTA ko punah bhejein.",
+            "hindi": "रिजेक्शन का कारण समझकर आवश्यक सुधार करें और दोबारा फॉर्म भरें तथा आवश्यक दस्तावेज RTA को पुनः भेजें।"
+        }
+    },
+    {
+        "id": 60,
+        "question": {
+            "english": "Can the same person claim for multiple folios?",
+            "hinglish": "Ek hi vyakti kai folio ke claim kar sakta hai?",
+            "hindi": "एक ही व्यक्ति कई फोलियो के क्लेम कर सकता है?"
+        },
+        "answer": {
+            "english": "Yes, if the same person is the holder in multiple folios, they can file a separate IEPF-5 form for each folio to claim.",
+            "hinglish": "Haan, ek hi vyakti yadi kai folio mein dharak hai to wah har folio ke liye alag-alag IEPF-5 form bharkar claim kar sakta hai.",
+            "hindi": "हां, एक ही व्यक्ति यदि कई फोलियो में धारक है तो वह हर फोलियो के लिए अलग-अलग IEPF-5 फॉर्म भरकर क्लेम कर सकता है।"
+        }
+    },
+    {
+        "id": 61,
+        "question": {
+            "english": "Does IEPF transfer shares to a demat account?",
+            "hinglish": "Kya IEPF demat khate mein share transfer karta hai?",
+            "hindi": "क्या IEPF डिमैट खाते में शेयर ट्रांसफर करता है?"
+        },
+        "answer": {
+            "english": "Yes, after a successful claim, IEPF transfers the shares to the investor's demat account.",
+            "hinglish": "Haan, safal claim ke baad IEPF shares ko niveshak ke demat khate mein transfer karta hai.",
+            "hindi": "हां, सफल क्लेम के बाद IEPF शेयरों को निवेशक के डिमैट खाते में ट्रांसफर करता है।"
+        }
+    },
+    {
+        "id": 62,
+        "question": {
+            "english": "Is a demat account mandatory for claiming from IEPF?",
+            "hinglish": "Kya IEPF se claim ke liye demat khata anivary hai?",
+            "hindi": "क्या IEPF से क्लेम के लिए डिमैट खाता अनिवार्य है?"
+        },
+        "answer": {
+            "english": "Yes, a valid demat account is necessary to receive the claim, as shares are transferred in electronic form.",
+            "hinglish": "Haan, claim prapt karne ke liye ek vaidh demat khata hona aavashyak hai, kyuki share electronic roop mein transfer kiye jaate hain.",
+            "hindi": "हां, क्लेम प्राप्त करने के लिए एक वैध डिमैट खाता होना आवश्यक है, क्योंकि शेयर इलेक्ट्रॉनिक रूप में ट्रांसफर किए जाते हैं।"
+        }
+    },
+    {
+        "id": 63,
+        "question": {
+            "english": "How to get a duplicate share certificate?",
+            "hinglish": "Duplicate share certificate kaise prapt karein?",
+            "hindi": "डुप्लीकेट शेयर सर्टिफिकेट कैसे प्राप्त करें?"
+        },
+        "answer": {
+            "english": "If your physical share certificate is lost, you can get a duplicate share certificate from the company or RTA by providing an affidavit and indemnity bond.",
+            "hinglish": "Agar aapka physical share certificate kho gaya hai, to aap company ya RTA se affidavit aur indemnity bond dekar duplicate share certificate prapt kar sakte hain.",
+            "hindi": "अगर आपका फिजिकल शेयर सर्टिफिकेट खो गया है, तो आप कंपनी या RTA से एफिडेविट और इंदेम्निटी बॉन्ड देकर डुप्लीकेट शेयर सर्टिफिकेट प्राप्त कर सकते हैं।"
+        }
+    },
+    {
+        "id": 64,
+        "question": {
+            "english": "How to transmit shares?",
+            "hinglish": "Shares ko transmit kaise karein?",
+            "hindi": "शेयरों को ट्रांसमिट कैसे करें?"
+        },
+        "answer": {
+            "english": "To transmit the shares of a deceased investor to the name of the heir, apply to the company and submit documents like the death certificate, succession certificate, etc.",
+            "hinglish": "Mrit niveshak ke shares ko uttradhikari ke naam par transmit karne ke liye company ko aavedan karein aur mrityu praman patra, uttradhikar praman patra aadi dastavej prastut karein.",
+            "hindi": "मृत निवेशक के शेयरों को उत्तराधिकारी के नाम पर ट्रांसमिट करने के लिए कंपनी को आवेदन करें और मृत्यु प्रमाणपत्र, उत्तराधिकार प्रमाणपत्र आदि दस्तावेज प्रस्तुत करें।"
+        }
+    },
+    {
+        "id": 65,
+        "question": {
+            "english": "Is a PAN card necessary in the claim process?",
+            "hinglish": "Kya PAN card claim prakriya mein aavashyak hai?",
+            "hindi": "क्या पैन कार्ड क्लेम प्रक्रिया में आवश्यक है?"
+        },
+        "answer": {
+            "english": "Yes, a PAN card is mandatory as a proof of identity and must be submitted with the documents.",
+            "hinglish": "Haan, PAN card pahchan praman ke roop mein anivary hai aur ise dastavejon ke saath jama karna zaroori hota hai.",
+            "hindi": "हां, पैन कार्ड पहचान प्रमाण के रूप में अनिवार्य है और इसे दस्तावेजों के साथ जमा करना जरूरी होता है।"
+        }
+    },
+    {
+        "id": 66,
+        "question": {
+            "english": "Is an Aadhaar card valid in IEPF claim?",
+            "hinglish": "Kya Aadhaar card IEPF claim mein manya hai?",
+            "hindi": "क्या आधार कार्ड IEPF क्लेम में मान्य है?"
+        },
+        "answer": {
+            "english": "Yes, an Aadhaar card is accepted as proof of identity and address, but it is necessary to provide it along with the PAN card.",
+            "hinglish": "Haan, Aadhaar card pahchan aur pate ke praman ke roop mein swikar kiya jata hai, lekin PAN card ke saath dena zaroori hota hai.",
+            "hindi": "हां, आधार कार्ड पहचान और पते के प्रमाण के रूप में स्वीकार किया जाता है, लेकिन पैन कार्ड के साथ देना जरूरी होता है।"
+        }
+    },
+    {
+        "id": 67,
+        "question": {
+            "english": "Are there any time limits related to IEPF matters?",
+            "hinglish": "Kya IEPF se jude mamlon ke liye koi samay sima hai?",
+            "hindi": "क्या IEPF से जुड़े मामलों के लिए कोई समय सीमा है?"
+        },
+        "answer": {
+            "english": "Yes, you have to file your claims within 7 years. After this, the shares and dividends are transferred to IEPF.",
+            "hinglish": "Haan, aapko apne dawe 7 varshon ke bhitar darj karne hote hain. Iske baad, shares aur labhansh IEPF ko transfer kar diye jaate hain.",
+            "hindi": "हाँ, आपको अपने दावे 7 वर्षों के भीतर दर्ज करने होते हैं। इसके बाद, शेयर और लाभांश IEPF को ट्रांसफर कर दिए जाते हैं।"
+        }
+    },
+    {
+        "id": 68,
+        "question": {
+            "english": "Can I file an online complaint with IEPF?",
+            "hinglish": "Kya main IEPF mein online shikayat darj kar sakta/sakti hu?",
+            "hindi": "क्या मैं ईपीएफ़ में ऑनलाइन शिकायत दर्ज कर सकता/सकती हूँ?"
+        },
+        "answer": {
+            "english": "Yes, you can file a complaint by visiting the IEPF website. There is a complaint portal available in the 'Investor Services' section.",
+            "hinglish": "Haan, aap IEPF ki website par jakar shikayat darj kar sakte hain. Wahan 'Investor Services' anubhag mein ek shikayat portal uplabdh hai.",
+            "hindi": "हाँ, आप IEPF की वेबसाइट पर जाकर शिकायत दर्ज कर सकते हैं। वहाँ 'Investor Services' अनुभाग में एक शिकायत पोर्टल उपलब्ध है।"
+        }
+    },
+    {
+        "id": 69,
+        "question": {
+            "english": "Can I view the status of my IEPF form after submission?",
+            "hinglish": "Kya main IEPF form jama karne ke baad uski sthiti dekh sakta/sakti hu?",
+            "hindi": "क्या IEPF फॉर्म जमा करने के बाद मैं उसकी स्थिति देख सकता/सकती हूँ?"
+        },
+        "answer": {
+            "english": "Yes, you can log in to the MCA portal and use the SRN number to check the status of your form.",
+            "hinglish": "Haan, aap MCA portal par log in karke aur SRN number ka upyog karke apne form ki sthiti dekh sakte hain.",
+            "hindi": "हाँ, आप MCA पोर्टल पर लॉग इन करके और SRN नंबर का उपयोग करके अपने फॉर्म की स्थिति देख सकते हैं।"
+        }
+    },
+    {
+        "id": 70,
+        "question": {
+            "english": "What can I do if my claim is rejected?",
+            "hinglish": "Agar mere dawe ko asvikar kar diya gaya ho to main kya kar sakta/sakti hu?",
+            "hindi": "अगर मेरे दावे को अस्वीकार कर दिया गया हो तो मैं क्या कर सकता/सकती हूँ?"
+        },
+        "answer": {
+            "english": "You can check the reason given by the IEPF authority, make the necessary corrections, and refile the claim.",
+            "hinglish": "Aap IEPF Pradhikaran dwara diye gaye karan ko dekhkar aavashyak sudhar kar sakte hain aur punah dava दायर kar sakte hain.",
+            "hindi": "आप IEPF प्राधिकरण द्वारा दिए गए कारण को देखकर आवश्यक सुधार कर सकते हैं और पुनः दावा दायर कर सकते हैं।"
+        }
+    },
+    {
+        "id": 71,
+        "question": {
+            "english": "Do I have to go to court to get a claim from IEPF?",
+            "hinglish": "Kya mujhe IEPF se dava prapt karne ke liye court mein jana hoga?",
+            "hindi": "क्या मुझे IEPF से दावा प्राप्त करने के लिए कोर्ट में जाना होगा?"
+        },
+        "answer": {
+            "english": "Generally no, but if there is a dispute or a matter related to inheritance, a court order may be required.",
+            "hinglish": "Aam taur par nahi, lekin yadi vivad ho ya virasat se sambandhit mamla ho to court ke aadesh ki aavashyakta ho sakti hai.",
+            "hindi": "आमतौर पर नहीं, लेकिन यदि विवाद हो या विरासत से संबंधित मामला हो तो कोर्ट के आदेश की आवश्यकता हो सकती है।"
+        }
+    },
+    {
+        "id": 72,
+        "question": {
+            "english": "How to prove the right to shares transferred to IEPF?",
+            "hinglish": "IEPF ko transfer hue shares par adhikar kaise sabit karein?",
+            "hindi": "IEPF को ट्रांसफर हुए शेयरों पर अधिकार कैसे साबित करें?"
+        },
+        "answer": {
+            "english": "You will have to submit valid documents such as share certificates, identity proof, address proof, and other claiming documents.",
+            "hinglish": "Aapko vaidh dastavej jaise share certificate, pahchan praman, pate ka praman aur anya daavedar dastavej jama karne honge.",
+            "hindi": "आपको वैध दस्तावेज़ जैसे शेयर सर्टिफिकेट, पहचान प्रमाण, पते का प्रमाण और अन्य दावेदार दस्तावेज़ जमा करने होंगे।"
+        }
+    },
+    {
+        "id": 73,
+        "question": {
+            "english": "What is the role of a nominee in the IEPF claim process?",
+            "hinglish": "IEPF mein dava karte samay nominee ka kya role hai?",
+            "hindi": "IEPF में दावा करते समय नॉमिनी का क्या रोल है?"
+        },
+        "answer": {
+            "english": "If the shareholder has appointed a nominee, the nominee can directly claim from IEPF.",
+            "hinglish": "Yadi shareधारक ne nominee niyukt kiya hai, to nominee seedhe IEPF se dava kar sakta/sakti hai.",
+            "hindi": "यदि शेयरधारक ने नॉमिनी नियुक्त किया है, तो नॉमिनी सीधे IEPF से दावा कर सकता/सकती है।"
+        }
+    },
+    {
+        "id": 74,
+        "question": {
+            "english": "Who can claim for a deceased shareholder?",
+            "hinglish": "Mrit shareधारक ke liye kaun dava kar sakta hai?",
+            "hindi": "मृतक शेयरधारक के लिए कौन दावा कर सकता है?"
+        },
+        "answer": {
+            "english": "The heir, legal successor, or nominee can claim with valid documents.",
+            "hinglish": "Uttradhikari, kanooni varis, ya namit vyakti vaidh dastavejon ke saath dava kar sakte hain.",
+            "hindi": "उत्तराधिकारी, कानूनी वारिस, या नामित व्यक्ति वैध दस्तावेज़ों के साथ दावा कर सकते हैं।"
+        }
+    },
+    {
+        "id": 75,
+        "question": {
+            "english": "How long does the IEPF claim process take?",
+            "hinglish": "IEPF claim prakriya mein kitna samay lagta hai?",
+            "hindi": "IEPF क्लेम प्रक्रिया में कितना समय लगता है?"
+        },
+        "answer": {
+            "english": "If all documents are correct, the process usually takes 60 to 120 days.",
+            "hinglish": "Sabhi dastavej sahi hone par prakriya mein aam taur par 60 se 120 din lagte hain.",
+            "hindi": "सभी दस्तावेज़ सही होने पर प्रक्रिया में आमतौर पर 60 से 120 दिन लगते हैं।"
+        }
+    },
+    {
+        "id": 76,
+        "question": {
+            "english": "Can I claim for more than one company with the same form?",
+            "hinglish": "Kya main ek se adhik companies ke liye ek hi form se dava kar sakta hu?",
+            "hindi": "क्या मैं एक से अधिक कंपनियों के लिए एक ही फॉर्म से दावा कर सकता हूँ?"
+        },
+        "answer": {
+            "english": "No, a separate form and documents have to be submitted for each company.",
+            "hinglish": "Nahi, har company ke liye alag-alag form aur dastavej jama karne hote hain.",
+            "hindi": "नहीं, हर कंपनी के लिए अलग-अलग फॉर्म और दस्तावेज़ जमा करने होते हैं।"
+        }
+    },
+    {
+        "id": 77,
+        "question": {
+            "english": "Is the IEPF claim process free?",
+            "hinglish": "Kya IEPF dava prakriya nishulk hai?",
+            "hindi": "क्या IEPF दावा प्रक्रिया निशुल्क है?"
+        },
+        "answer": {
+            "english": "Yes, but there may be documentary costs like notary, stamp paper, and courier.",
+            "hinglish": "Haan, lekin notary, stamp paper, aur courier jaise dastavejiy lagatein ho sakti hain.",
+            "hindi": "हाँ, लेकिन नोटरी, स्टाम्प पेपर, और कूरियर जैसे दस्तावेज़ीय लागतें हो सकती हैं।"
+        }
+    },
+    {
+        "id": 78,
+        "question": {
+            "english": "Is it necessary for shares to be in physical form?",
+            "hinglish": "Kya shares physical form mein hona zaroori hai?",
+            "hindi": "क्या शेयर फिजिकल फॉर्म में होना ज़रूरी है?"
+        },
+        "answer": {
+            "english": "No, both demat and physical shares fall under the purview of IEPF.",
+            "hinglish": "Nahi, demat aur physical dono shares IEPF ke dayre mein aate hain.",
+            "hindi": "नहीं, डिमेट और फिजिकल दोनों शेयर IEPF के दायरे में आते हैं।"
+        }
+    },
+    {
+        "id": 79,
+        "question": {
+            "english": "Why do I need to dematerialize my shares?",
+            "hinglish": "Mujhe apne shares demat karne ki aavashyakta kyon hai?",
+            "hindi": "मुझे अपने शेयर डिमेट करने की आवश्यकता क्यों है?"
+        },
+        "answer": {
+            "english": "Dematerialization makes the process faster and reduces the need for physical proof.",
+            "hinglish": "Demat se prakriya tez hoti hai aur physical praman ki aavashyakta kam ho jaati hai.",
+            "hindi": "डिमेट से प्रक्रिया तेज होती है और फिजिकल प्रमाण की आवश्यकता कम हो जाती है।"
+        }
+    },
+    {
+        "id": 80,
+        "question": {
+            "english": "Is a PAN card mandatory for IEPF?",
+            "hinglish": "Kya PAN card anivary hai IEPF ke liye?",
+            "hindi": "क्या पैन कार्ड अनिवार्य है IEPF के लिए?"
+        },
+        "answer": {
+            "english": "Yes, a PAN card is required as proof of identity.",
+            "hinglish": "Haan, PAN card pahchan praman ke roop mein aavashyak hota hai.",
+            "hindi": "हाँ, पैन कार्ड पहचान प्रमाण के रूप में आवश्यक होता है।"
+        }
+    },
+    {
+        "id": 81,
+        "question": {
+            "english": "How to track IEPF claims?",
+            "hinglish": "IEPF claims ko track kaise karein?",
+            "hindi": "IEPF क्लेम को ट्रैक कैसे करें?"
+        },
+        "answer": {
+            "english": "You can track it with the help of the SRN number and the MCA portal.",
+            "hinglish": "Aap SRN number aur MCA portal ki madad se track kar sakte hain.",
+            "hindi": "आप SRN नंबर और MCA पोर्टल की मदद से ट्रैक कर सकते हैं।"
+        }
+    },
+    {
+        "id": 82,
+        "question": {
+            "english": "Is the shareholder's bank account necessary for the claim?",
+            "hinglish": "Kya shareधारक ka bank khata dava ke liye zaroori hai?",
+            "hindi": "क्या शेयरधारक का बैंक खाता दावा के लिए जरूरी है?"
+        },
+        "answer": {
+            "english": "Yes, the claim amount is transferred to that bank account.",
+            "hinglish": "Haan, dava rashi usi bank khate mein transfer hoti hai.",
+            "hindi": "हाँ, दावा राशि उसी बैंक खाते में ट्रांसफर होती है।"
+        }
+    },
+    {
+        "id": 83,
+        "question": {
+            "english": "Is it necessary to provide a passbook copy for IEPF?",
+            "hinglish": "Kya IEPF ke liye passbook copy dena zaroori hai?",
+            "hindi": "क्या IEPF के लिए पासबुक कॉपी देना ज़रूरी है?"
+        },
+        "answer": {
+            "english": "Yes, a self-attested copy of the passbook should be provided as proof of the bank account.",
+            "hinglish": "Haan, bank khata praman ke liye passbook ki self-attested copy di jani chahiye.",
+            "hindi": "हाँ, बैंक खाता प्रमाण के लिए पासबुक की सेल्फ-अटेस्टेड कॉपी दी जानी चाहिए।"
+        }
+    },
+    {
+        "id": 84,
+        "question": {
+            "english": "Can I file an IEPF claim even if I am an NRI?",
+            "hinglish": "Kya main NRI hote hue bhi IEPF dava kar sakta/sakti hu?",
+            "hindi": "क्या मैं NRI होते हुए भी IEPF दावा कर सकता/सकती हूँ?"
+        },
+        "answer": {
+            "english": "Yes, NRI investors can also file claims with valid documents.",
+            "hinglish": "Haan, NRI niveshak bhi vaidh dastavejon ke saath dava kar sakte hain.",
+            "hindi": "हाँ, NRI निवेशक भी वैध दस्तावेज़ों के साथ दावा कर सकते हैं।"
+        }
+    },
+    {
+        "id": 85,
+        "question": {
+            "english": "Is an agent needed in the claim process?",
+            "hinglish": "Kya claim process mein kisi agent ki zaroorat hai?",
+            "hindi": "क्या क्लेम प्रोसेस में किसी एजेंट की ज़रूरत है?"
+        },
+        "answer": {
+            "english": "It depends on your convenience; you can apply yourself or take the help of a professional.",
+            "hinglish": "Yah aapki suvidha par nirbhar karta hai, aap khud bhi aavedan kar sakte hain ya professional ki madad le sakte hain.",
+            "hindi": "यह आपकी सुविधा पर निर्भर करता है, आप खुद भी आवेदन कर सकते हैं या प्रोफेशनल की मदद ले सकते हैं।"
+        }
+    },
+    {
+        "id": 86,
+        "question": {
+            "english": "Is a death certificate of the deceased shareholder necessary?",
+            "hinglish": "Kya mrit shareधारक ka death certificate zaroori hai?",
+            "hindi": "क्या मृत शेयरधारक का डेथ सर्टिफिकेट ज़रूरी है?"
+        },
+        "answer": {
+            "english": "Yes, this document is most necessary when you are claiming as an heir.",
+            "hinglish": "Haan, yah dastavej sabse zaroori hai jab aap varis ke roop mein dava kar rahe hon.",
+            "hindi": "हाँ, यह दस्तावेज़ सबसे जरूरी है जब आप वारिस के रूप में दावा कर रहे हों।"
+        }
+    },
+    {
+        "id": 87,
+        "question": {
+            "english": "Do I have to publish a notice in the newspaper?",
+            "hinglish": "Kya mujhe akhbar mein soochana prakashit karni hoti hai?",
+            "hindi": "क्या मुझे अखबार में सूचना प्रकाशित करनी होती है?"
+        },
+        "answer": {
+            "english": "Generally no, but some companies may ask for it in special cases.",
+            "hinglish": "Samanyatah nahi, lekin kuchh companies vishesh mamalon mein yah mang sakti hain.",
+            "hindi": "सामान्यतः नहीं, लेकिन कुछ कंपनियां विशेष मामलों में यह मांग सकती हैं।"
+        }
+    },
+    {
+        "id": 88,
+        "question": {
+            "english": "How to certify IEPF documents?",
+            "hinglish": "IEPF ke dastavej kaise pramanit karein?",
+            "hindi": "IEPF के दस्तावेज़ कैसे प्रमाणित करें?"
+        },
+        "answer": {
+            "english": "The documents need to be verified by a notary or a gazetted officer.",
+            "hinglish": "Dastavejon ko notary ya gazetted adhikari se satyapit karana aavashyak hai.",
+            "hindi": "दस्तावेज़ों को नोटरी या गज़ेटेड अधिकारी से सत्यापित कराना आवश्यक है।"
+        }
+    },
+    {
+        "id": 89,
+        "question": {
+            "english": "Is proof of address necessary?",
+            "hinglish": "Kya pate ka praman zaroori hai?",
+            "hindi": "क्या पते का प्रमाण जरूरी है?"
+        },
+        "answer": {
+            "english": "Yes, proof of address like an Aadhaar card, electricity bill, or bank statement is necessary.",
+            "hinglish": "Haan, jaise Aadhaar card, bijli bill, ya bank statement ka praman zaroori hota hai.",
+            "hindi": "हाँ, जैसे आधार कार्ड, बिजली बिल, या बैंक स्टेटमेंट का प्रमाण जरूरी होता है।"
+        }
+    },
+    {
+        "id": 90,
+        "question": {
+            "english": "Is an affidavit required for IEPF?",
+            "hinglish": "Kya IEPF ke liye affidavit dena hota hai?",
+            "hindi": "क्या IEPF के लिए अफिडेविट देना होता है?"
+        },
+        "answer": {
+            "english": "Yes, an affidavit on stamp paper is required to prove the authenticity of the claim.",
+            "hinglish": "Haan, dawe ki satyata ke liye stamp paper par ek shapathpatra (Affidavit) dena padta hai.",
+            "hindi": "हाँ, दावे की सत्यता के लिए स्टाम्प पेपर पर एक शपथपत्र (Affidavit) देना पड़ता है।"
+        }
+    },
+    {
+        "id": 91,
+        "question": {
+            "english": "Do I need a stamp paper for the claim?",
+            "hinglish": "Kya mujhe claim ke liye stamp paper ki zaroorat hai?",
+            "hindi": "क्या मुझे क्लेम के लिए स्टाम्प पेपर की जरूरत है?"
+        },
+        "answer": {
+            "english": "Yes, the affidavit and indemnity bond need to be made on stamp paper.",
+            "hinglish": "Haan, affidavit aur indemnity bond stamp paper par banana zaroori hota hai.",
+            "hindi": "हाँ, affidavit और indemnity bond स्टाम्प पेपर पर बनाना जरूरी होता है।"
+        }
+    },
+    {
+        "id": 92,
+        "question": {
+            "english": "What documents are required?",
+            "hinglish": "Kaun-kaun se dastavej aavashyak hote hain?",
+            "hindi": "कौन-कौन से दस्तावेज़ आवश्यक होते हैं?"
+        },
+        "answer": {
+            "english": "Share certificate, PAN card, identity proof, address proof, death certificate (if applicable).",
+            "hinglish": "Share praman patra, PAN card, pahchan praman, pate ka praman, death certificate (yadi lagoo ho).",
+            "hindi": "शेयर प्रमाण पत्र, पैन कार्ड, पहचान प्रमाण, पते का प्रमाण, डेथ सर्टिफिकेट (यदि लागू हो)।"
+        }
+    },
+    {
+        "id": 93,
+        "question": {
+            "english": "Is a succession certificate necessary?",
+            "hinglish": "Kya varis praman patra aavashyak hai?",
+            "hindi": "क्या वारिस प्रमाण पत्र आवश्यक है?"
+        },
+        "answer": {
+            "english": "Yes, if there is no nominee, a legal succession certificate is necessary.",
+            "hinglish": "Haan, yadi koi namit vyakti nahi hai to kanooni varis praman patra zaroori hota hai.",
+            "hindi": "हाँ, यदि कोई नामित व्यक्ति नहीं है तो कानूनी वारिस प्रमाण पत्र जरूरी होता है।"
+        }
+    },
+    {
+        "id": 94,
+        "question": {
+            "english": "Is a court order necessary?",
+            "hinglish": "Kya adalat ka aadesh aavashyak hota hai?",
+            "hindi": "क्या अदालत का आदेश आवश्यक होता है?"
+        },
+        "answer": {
+            "english": "If there is a dispute or multiple claimants, a court order may be required.",
+            "hinglish": "Yadi vivad hai ya kai davedar hain to adalat ka aadesh zaroori ho sakta hai.",
+            "hindi": "यदि विवाद है या कई दावेदार हैं तो अदालत का आदेश ज़रूरी हो सकता है।"
+        }
+    },
+    {
+        "id": 95,
+        "question": {
+            "english": "Will IEPF send the shares directly to me?",
+            "hinglish": "Kya IEPF mujhe seedhe shares bhej dega?",
+            "hindi": "क्या IEPF मुझे सीधे शेयर भेज देगा?"
+        },
+        "answer": {
+            "english": "No, IEPF transfers the shares back to the concerned company, which then delivers the shares in your name.",
+            "hinglish": "Nahi, IEPF shares sambandhit company ko wapas transfer karta hai, jo aapke naam par share deliver karti hai.",
+            "hindi": "नहीं, IEPF शेयर संबंधित कंपनी को वापस ट्रांसफर करता है, जो आपके नाम पर शेयर डिलीवर करती है।"
+        }
+    },
+    {
+        "id": 96,
+        "question": {
+            "english": "Do I get an email notification during the claim?",
+            "hinglish": "Kya claim ke dauran email soochana milti hai?",
+            "hindi": "क्या क्लेम के दौरान ईमेल सूचना मिलती है?"
+        },
+        "answer": {
+            "english": "Yes, information about the SRN number and status is sent via email.",
+            "hinglish": "Haan, SRN number aur sthiti ki jankari email dwara di jaati hai.",
+            "hindi": "हाँ, SRN नंबर और स्थिति की जानकारी ईमेल द्वारा दी जाती है।"
+        }
+    },
+    {
+        "id": 97,
+        "question": {
+            "english": "Is it necessary to call or follow up after sending documents?",
+            "hinglish": "Kya dastavej bhejne ke baad call ya followup zaroori hai?",
+            "hindi": "क्या दस्तावेज़ भेजने के बाद कॉल या फॉलोअप ज़रूरी है?"
+        },
+        "answer": {
+            "english": "It is not mandatory, but following up can speed up the process.",
+            "hinglish": "Anivary nahi, lekin followup karne se prakriya tez ho sakti hai.",
+            "hindi": "अनिवार्य नहीं, लेकिन फॉलोअप करने से प्रक्रिया तेज हो सकती है।"
+        }
+    },
+    {
+        "id": 98,
+        "question": {
+            "english": "Can I claim on behalf of someone else?",
+            "hinglish": "Kya main kisi aur ki or se dava kar sakta hu?",
+            "hindi": "क्या मैं किसी और की ओर से दावा कर सकता हूँ?"
+        },
+        "answer": {
+            "english": "Yes, if you have a valid power of attorney or legal documents.",
+            "hinglish": "Haan, agar aapke paas vaidh power of attorney ya kanooni dastavej hon.",
+            "hindi": "हाँ, अगर आपके पास वैध पावर ऑफ अटॉर्नी या कानूनी दस्तावेज़ हों।"
+        }
+    },
+    {
+        "id": 99,
+        "question": {
+            "english": "Are documents sent by post accepted?",
+            "hinglish": "Kya dak se bheje gaye dastavej swikar kiye jaate hain?",
+            "hindi": "क्या डाक से भेजे गए दस्तावेज़ स्वीकार किए जाते हैं?"
+        },
+        "answer": {
+            "english": "Yes, but you should use a courier service with tracking facility.",
+            "hinglish": "Haan, lekin tracking suvidha wali courier sewa ka prayog karein.",
+            "hindi": "हाँ, लेकिन ट्रैकिंग सुविधा वाली कूरियर सेवा का प्रयोग करें।"
+        }
+    },
+    {
+        "id": 100,
+        "question": {
+            "english": "Are duplicate share certificates valid for IEPF?",
+            "hinglish": "Kya duplicate share certificate IEPF ke liye manya hain?",
+            "hindi": "क्या डुप्लिकेट शेयर सर्टिफिकेट IEPF के लिए मान्य हैं?"
+        },
+        "answer": {
+            "english": "Yes, if authorized by the company.",
+            "hinglish": "Haan, yadi company dwara adhikrit hai.",
+            "hindi": "हाँ, यदि कंपनी द्वारा अधिकृत है।"
+        }
+    },
+    {
+        "id": 101,
+        "question": {
+            "english": "What happens if the company name has changed?",
+            "hinglish": "Agar company ka naam badal gaya ho to kya hoga?",
+            "hindi": "अगर कंपनी का नाम बदल गया हो तो क्या होगा?"
+        },
+        "answer": {
+            "english": "You will have to mention the new name of the company and the old share certificate.",
+            "hinglish": "Aapko company ka naya naam aur purane share praman patra ka ullekh karna hoga.",
+            "hindi": "आपको कंपनी का नया नाम और पुराने शेयर प्रमाण पत्र का उल्लेख करना होगा।"
+        }
+    },
+    {
+        "id": 102,
+        "question": {
+            "english": "Is GST applicable in IEPF claims?",
+            "hinglish": "Kya IEPF daave mein GST lagoo hota hai?",
+            "hindi": "क्या IEPF दावे में GST लागू होता है?"
+        },
+        "answer": {
+            "english": "No, it is an investor service and GST is not applicable on it.",
+            "hinglish": "Nahi, yah ek niveshak sewa hai aur is par GST lagoo nahi hota.",
+            "hindi": "नहीं, यह निवेशक सेवा है और इस पर जीएसटी लागू नहीं होता।"
+        }
+    },
+    {
+        "id": 103,
+        "question": {
+            "english": "Which website to apply on?",
+            "hinglish": "Kis website par aavedan karein?",
+            "hindi": "किस वेबसाइट पर आवेदन करें?"
+        },
+        "answer": {
+            "english": "You can apply on the official MCA website https://www.iepf.gov.in.",
+            "hinglish": "Aap MCA ki aadhikarik website https://www.iepf.gov.in par aavedan kar sakte hain.",
+            "hindi": "आप MCA की आधिकारिक वेबसाइट https://www.iepf.gov.in पर आवेदन कर सकते हैं।"
+        }
+    },
+    {
+        "id": 104,
+        "question": {
+            "english": "Is a mobile number mandatory?",
+            "hinglish": "Kya mobile number anivary hai?",
+            "hindi": "क्या मोबाइल नंबर अनिवार्य है?"
+        },
+        "answer": {
+            "english": "Yes, it is necessary for contact and OTP verification.",
+            "hinglish": "Haan, sampark aur OTP satyapan ke liye aavashyak hai.",
+            "hindi": "हाँ, संपर्क और OTP सत्यापन के लिए आवश्यक है।"
+        }
+    },
+    {
+        "id": 105,
+        "question": {
+            "english": "Is it necessary to have Aadhaar linked for the application?",
+            "hinglish": "Kya aavedan ke liye Aadhaar link hona aavashyak hai?",
+            "hindi": "क्या आवेदन के लिए आधार लिंक होना आवश्यक है?"
+        },
+        "answer": {
+            "english": "No, but Aadhaar is useful for identification.",
+            "hinglish": "Nahi, lekin Aadhaar pahchan ke liye upyogi hota hai.",
+            "hindi": "नहीं, लेकिन पहचान के लिए आधार उपयोगी होता है।"
+        }
+    },
+    {
+        "id": 106,
+        "question": {
+            "english": "How will I get information about my SRN number?",
+            "hinglish": "Mujhe apne SRN number ki jankari kaise milegi?",
+            "hindi": "मुझे अपने SRN नंबर की जानकारी कैसे मिलेगी?"
+        },
+        "answer": {
+            "english": "You will receive the SRN number on your email and screen after submitting the application form.",
+            "hinglish": "Aapko SRN number aavedan form jama karne ke baad email aur screen par dikhayi dega.",
+            "hindi": "आपको SRN नंबर आवेदन फॉर्म जमा करने के बाद ईमेल और स्क्रीन पर दिखाई देगा।"
+        }
+    }
+]
